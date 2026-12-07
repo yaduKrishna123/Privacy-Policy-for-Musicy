@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Permissions and Data Usage – Musicy</title>
+  <meta name="description" content="Every Android permission Musicy declares, why it is needed and what happens to your data.">
+  <link rel="stylesheet" href="../assets/style.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="inner">
+      <a class="brand" href="../"><span class="logo" aria-hidden="true">♪</span>Musicy</a>
+      <nav aria-label="Legal pages">
+        <ul>
+          <li><a href="../">Privacy Policy</a></li>
+          <li><a href="./" aria-current="page">Permissions</a></li>
+          <li><a href="../terms/">Terms</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <h1>Permissions and Data Usage</h1>
+    <p class="meta">App: <strong>Musicy</strong> · Last updated 6 December 2026</p>
+    <p>This is every permission Musicy declares in its Android manifest, including one added by an Android library. Permissions you can allow or deny are managed in <em>Android Settings › Apps › Musicy › Permissions</em>. The same list is available in the app under <em>Settings › Privacy &amp; Legal › Permissions &amp; Data Usage</em>.</p>
+
+    <div class="table-wrap">
+      <table>
+        <thead>
+          <tr><th>Permission</th><th>Why it's needed</th><th>Required?</th><th>Your data</th></tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td><strong>Music and audio</strong><br><code>READ_MEDIA_AUDIO</code><br>Android 13+</td>
+            <td>Find the songs stored on your device so you can play them (Scan music, Scanned Music).</td>
+            <td>Needed to play music already on your device. You can decline and still play songs you import.</td>
+            <td>Stays on your device.</td>
+          </tr>
+          <tr>
+            <td><strong>Files and media (read)</strong><br><code>READ_EXTERNAL_STORAGE</code><br>Android 12L and older</td>
+            <td>The same as above on older Android versions.</td>
+            <td>Needed to play music already on your device. You can decline and still play songs you import.</td>
+            <td>Stays on your device.</td>
+          </tr>
+          <tr>
+            <td><strong>Files and media (write)</strong><br><code>WRITE_EXTERNAL_STORAGE</code><br>Android 9 and older</td>
+            <td>Save imported songs to the shared Music/Musicy folder.</td>
+            <td>Optional. If it isn't allowed, imported songs are saved in Musicy's private storage instead.</td>
+            <td>Stays on your device.</td>
+          </tr>
+          <tr>
+            <td><strong>Notifications</strong><br><code>POST_NOTIFICATIONS</code><br>Android 13+</td>
+            <td>Show import progress and results, and engine update status.</td>
+            <td>Optional. Music still plays without it; Android shows media playback controls for music apps.</td>
+            <td>Stays on your device.</td>
+          </tr>
+          <tr>
+            <td><strong>Internet access</strong><br><code>INTERNET</code></td>
+            <td>Import audio from links you provide and download import engine updates.</td>
+            <td>Needed for importing only. Playing music on your device works offline.</td>
+            <td>Your device connects directly to the website you import from and to GitHub. See the <a href="../">Privacy Policy</a>.</td>
+          </tr>
+          <tr>
+            <td><strong>View network connections</strong><br><code>ACCESS_NETWORK_STATE</code></td>
+            <td>Wait for a connection before starting imports and update checks.</td>
+            <td>Needed for importing.</td>
+            <td>Stays on your device.</td>
+          </tr>
+          <tr>
+            <td><strong>Background playback</strong><br><code>FOREGROUND_SERVICE</code>, <code>FOREGROUND_SERVICE_MEDIA_PLAYBACK</code></td>
+            <td>Keep music playing when you leave Musicy or turn off the screen.</td>
+            <td>Necessary for background playback.</td>
+            <td>Stays on your device.</td>
+          </tr>
+          <tr>
+            <td><strong>Background imports</strong><br><code>FOREGROUND_SERVICE_DATA_SYNC</code></td>
+            <td>Let an import you started finish while Musicy is in the background.</td>
+            <td>Necessary for imports.</td>
+            <td>Downloads from the website you import from.</td>
+          </tr>
+          <tr>
+            <td><strong>Prevent device from sleeping</strong><br><code>WAKE_LOCK</code></td>
+            <td>Keep playback and imports running while the screen is off.</td>
+            <td>Necessary for background playback and imports.</td>
+            <td>Stays on your device.</td>
+          </tr>
+          <tr>
+            <td><strong>Run at startup</strong><br><code>RECEIVE_BOOT_COMPLETED</code></td>
+            <td>Reschedule unfinished imports and the daily engine update check after a restart. Added by Android's WorkManager library.</td>
+            <td>Automatic; can't be turned off individually.</td>
+            <td>Stays on your device.</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+
+    <h2>What Musicy does not request</h2>
+    <p>Musicy does not request location, contacts, camera, microphone, phone, SMS, calendar, account or advertising ID access.</p>
+  </main>
+
+  <footer>
+    <div class="inner">
+      <p>Musicy · <a href="../">Privacy Policy</a> · <a href="./">Permissions</a> · <a href="../terms/">Terms &amp; Conditions</a></p>
+    </div>
+  </footer>
+</body>
+</html>

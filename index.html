@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Privacy Policy – Musicy</title>
+  <meta name="description" content="Privacy Policy for Musicy, a local-first music player for Android.">
+  <link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="inner">
+      <a class="brand" href="./"><span class="logo" aria-hidden="true">♪</span>Musicy</a>
+      <nav aria-label="Legal pages">
+        <ul>
+          <li><a href="./" aria-current="page">Privacy Policy</a></li>
+          <li><a href="permissions/">Permissions</a></li>
+          <li><a href="terms/">Terms</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <h1>Privacy Policy</h1>
+    <p class="meta">App: <strong>Musicy</strong> (Android, package <code>com.example.musicy</code>) · Effective 6 December 2026 · Last updated 6 December 2026</p>
+
+    <div class="summary">
+      <p><strong>Summary.</strong> Musicy is a music player for the audio files on your device. It can also import audio from a web link you provide, using an engine (yt-dlp and FFmpeg) that runs on your phone.</p>
+      <p>Musicy has no account, no developer-operated server, no advertising, no analytics and no crash-reporting service. The developer does not receive your library, playlists, listening history or the links you import.</p>
+      <p>Musicy does connect to the internet in two situations: when you import a link (your device talks directly to that website), and when it checks GitHub for updates to the import engine. Both are described below.</p>
+    </div>
+
+    <h2>Who we are</h2>
+    <p>Musicy is developed by <span class="todo">Yadu Krishna</span>. Contact: <span class="todo">mailmeyadukrishnanm7@gmail.com</span>.</p>
+
+    <h2>Information Musicy accesses</h2>
+    <ul class="list">
+      <li>Audio files on your device and their details (title, artist, album, duration, file size, file type, date added, file location and embedded album art), read through Android's media library (MediaStore) after you allow access to music and audio.</li>
+      <li>Links you paste into the Import screen or share to Musicy from another app.</li>
+      <li>Information about the imported audio provided by the website you import from (such as title, artist, duration and a thumbnail image).</li>
+    </ul>
+    <p>Musicy does not access your contacts, location, camera, microphone, phone, SMS, calendar, accounts or advertising ID.</p>
+
+    <h2>Information stored on your device</h2>
+    <p>Musicy keeps the following in a private database and settings file on your device:</p>
+    <ul class="list">
+      <li>Song details for scanned and imported music, and which songs you added to All Music.</li>
+      <li>Favorites and playlists you create.</li>
+      <li>Playback history (the most recent 500 plays), used for the "recently played" sections.</li>
+      <li>The import queue and import history: the source link, title, artist, chosen quality, file size, status and any error message.</li>
+      <li>Album art downloaded during imports.</li>
+      <li>App settings (theme, audio quality, download location, automatic scanning, import notifications, sort order, last scan time) and the state of the import engine (installed version and last update check).</li>
+    </ul>
+    <p>Imported audio files are saved either in <code>Music/Musicy</code> (visible to other apps on your device) or in Musicy's private storage, depending on the "Download location" setting.</p>
+
+    <h2>Information that leaves your device</h2>
+    <h3>Importing a link</h3>
+    <p>When you import, your device connects directly to the website in that link to read information about the audio, download it, and download its thumbnail image. Like any web request, that website receives your IP address, standard request headers and the link being requested, and handles them under its own privacy policy. Musicy does not send your library, playlists or history to these websites, and nothing passes through a Musicy server. Links that start with <code>http://</code> (rather than <code>https://</code>) are not encrypted in transit.</p>
+    <h3>Import engine updates</h3>
+    <p>About once a day while you are connected to a network, when you tap "Update import engine", or after an import fails, Musicy contacts GitHub (<code>api.github.com</code> and <code>github.com</code>) over HTTPS to check for and download the latest yt-dlp release. GitHub receives your IP address and the app identifier "Musicy-Android". No personal information, links or library data are sent.</p>
+    <h3>Android backup</h3>
+    <p>Musicy allows Android's built-in backup. If backup is turned on for your device, Android may include Musicy's settings and database in your device backup, which is stored with your Google account under Google's terms. The developer cannot access these backups. You control this in your device's backup settings.</p>
+    <h3>System media controls</h3>
+    <p>While music plays, the song title, artist and artwork are shown in Android's media notification and lock screen, and are available to devices you connect, such as Bluetooth headphones or a car. This is handled by Android on your device.</p>
+
+    <h2>Why Musicy asks for permissions</h2>
+    <ul class="list">
+      <li><strong>Music and audio</strong> (or storage on Android 12 and older): to find and play the songs on your device.</li>
+      <li><strong>Notifications</strong>: to show playback controls and import progress.</li>
+      <li><strong>Internet</strong>: to import links you provide and to update the import engine.</li>
+      <li><strong>Background services</strong>: to keep music playing and imports running when you leave the app.</li>
+    </ul>
+    <p>See <a href="permissions/">Permissions and Data Usage</a> for the full list, including which permissions are optional.</p>
+
+    <h2>Third-party components and services</h2>
+    <ul class="list">
+      <li><strong>yt-dlp, FFmpeg and a Python runtime</strong> (through the open-source youtubedl-android library) run on your device to import audio. They do not send data to the developer.</li>
+      <li><strong>GitHub</strong> hosts yt-dlp releases. See the <a href="https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement" rel="noopener">GitHub General Privacy Statement</a>.</li>
+      <li><strong>Websites you import from</strong> receive the requests described above under their own terms and privacy policies.</li>
+      <li><strong>Android Jetpack libraries</strong> (including Media3, Room, DataStore and WorkManager), Hilt and the Coil image loader are used inside the app. Musicy does not include advertising, analytics, attribution or crash-reporting SDKs.</li>
+    </ul>
+
+    <h2>Data security</h2>
+    <p>Musicy's database, settings, artwork and private music folder are stored in app-private storage protected by Android's app sandbox. Files saved to <code>Music/Musicy</code> can be read by other apps that have access to your music.</p>
+    <p>Engine updates are downloaded only from GitHub over HTTPS and are checked against a published SHA-256 checksum before use. The local database is not separately encrypted; it relies on your device's own security (screen lock and device encryption).</p>
+
+    <h2>Keeping and deleting your information</h2>
+    <p>Your information stays on your device until you remove it. The developer holds no copy, so there is no account or server data to delete.</p>
+    <ul class="list">
+      <li><strong>Remove from All Music</strong> removes a song from your library list only. The audio file stays on your device.</li>
+      <li><strong>Delete from device</strong> (imported songs) deletes the audio file and its downloaded album art.</li>
+      <li>Songs found by scanning are your own files. Musicy does not delete them; use your file manager. On the next scan, entries for deleted files are removed, or marked missing if they are still in your library, favorites or a playlist.</li>
+      <li>Playlists can be deleted from the playlist screen, and import history can be cleared from Import history.</li>
+      <li><strong>Settings › Clear temporary files</strong> removes unfinished import files and cached images.</li>
+      <li><strong>Android Settings › Apps › Musicy › Storage › Clear storage</strong> deletes all of Musicy's data, including playback history.</li>
+      <li>Uninstalling Musicy deletes its private data. Songs saved to <code>Music/Musicy</code> remain until you delete them.</li>
+    </ul>
+
+    <h2>Children</h2>
+    <p>Musicy is a general audience music player and is not directed at children under 13. It does not knowingly collect personal information from children.</p>
+
+    <h2>Changes to this policy</h2>
+    <p>If this policy changes, the updated version will be published in the app and on this page with a new "Last updated" date.</p>
+
+    <h2>Contact</h2>
+    <p>Questions about this policy or your privacy can be sent to <span class="todo">Yadu Krishna</span> at <span class="todo">mailmeyadukrishnanm7@gmail.com</span>.</p>
+  </main>
+
+  <footer>
+    <div class="inner">
+      <p>Musicy · <a href="./">Privacy Policy</a> · <a href="permissions/">Permissions</a> · <a href="terms/">Terms &amp; Conditions</a></p>
+    </div>
+  </footer>
+</body>
+</html>
